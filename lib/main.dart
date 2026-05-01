@@ -1,11 +1,9 @@
-import 'package:daily_spark/cubits/cubit/category_cubit.dart';
 import 'package:daily_spark/database/categorieshelper.dart';
 import 'package:daily_spark/database/mealsDetailsHelper.dart';
 import 'package:daily_spark/database/mealshelper.dart';
 import 'package:daily_spark/database/randomHelper.dart';
 import 'package:daily_spark/screens/mainscreen.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 
 void main() async {
   await ApiHelper.initDio();

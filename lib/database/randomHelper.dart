@@ -10,6 +10,14 @@ abstract class RandomHelper {
         receiveDataWhenStatusError: true,
       ),
     );
+    _dio!.interceptors.add(LogInterceptor(
+      request: true,
+      requestHeader: false,
+      requestBody: false,
+      responseHeader: false,
+      responseBody: true,
+      error: true,
+    ));
   }
 
   static Future<Response<dynamic>> getAllData({

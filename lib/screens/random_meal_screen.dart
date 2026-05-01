@@ -1,10 +1,7 @@
 import 'package:daily_spark/cubits/cubit/random_cubit.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import '../cubits/cubit/meals_details_cubit.dart';
-import '../cubits/cubit/meals_details_state.dart';
 import '../cubits/cubit/random_state.dart';
-import '../database/randomHelper.dart';
 
 class RandomMealScreen extends StatelessWidget {
 

@@ -1,5 +1,4 @@
 import '../../models/meal_details_model.dart';
-import '../../models/model.dart';
 
 sealed class RandomState {}
 

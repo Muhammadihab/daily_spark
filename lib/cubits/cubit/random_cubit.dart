@@ -1,14 +1,8 @@
 import 'package:bloc/bloc.dart';
 import 'package:daily_spark/cubits/cubit/random_state.dart';
-import 'package:daily_spark/database/categorieshelper.dart';
-import 'package:daily_spark/models/categoryModel.dart';
 import 'package:dio/dio.dart';
-import '../../database/mealshelper.dart';
 import '../../database/randomHelper.dart';
 import '../../models/meal_details_model.dart';
-import '../../models/model.dart';
-import 'category_state.dart';
-import 'meals_state.dart';
 
 class RandomCubit extends Cubit<RandomState> {
   RandomCubit() : super(RandomInitial());
