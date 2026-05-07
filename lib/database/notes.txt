@@ -1,0 +1,27 @@
+Notes on the API part
+
+-Try to make a general folder to the base url and endpoints, in case they changed 
+
+---and put all the data files in one folder :---
+
+-make a module folder where you will handle all your requests.
+
+in the module folder add
+
+a folder for a certain feature and in this folder add the models , data , enums and params files 
+
+the enums and params are optional based on the project or you can add all them in the model file it's up to you tho
+
+
+so the api is working and I can see the response 
+
+but the app is not scalable
+
+the architecture is is not clean
+
+this app is perfect based on the timeline and it's purpose , but of course the api handling and structure is not suitable for production
+
+
+
+
+
