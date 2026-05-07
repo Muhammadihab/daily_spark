@@ -10,6 +10,16 @@ abstract class ApiHelper {
         receiveDataWhenStatusError: true,
       ),
     );
+
+    //Add this so you can see your logs, to test the api response
+    _dio!.interceptors.add(LogInterceptor(
+      request: true,
+      requestHeader: false,
+      requestBody: false,
+      responseHeader: false,
+      responseBody: true,
+      error: true,
+    ));
   }
 
   static Future<Response<dynamic>> getAllData({

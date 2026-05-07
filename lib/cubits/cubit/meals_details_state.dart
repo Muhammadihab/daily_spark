@@ -1,4 +1,3 @@
-import 'package:daily_spark/models/categoryModel.dart';
 
 import '../../models/meal_details_model.dart';
 
